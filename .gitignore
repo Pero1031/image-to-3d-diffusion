@@ -4,3 +4,5 @@ logs/
 __pycache__/
 *.ckpt
 *.safetensors
+presentation/figures_en/
+presentation/figures_ja/

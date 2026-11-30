@@ -20,7 +20,7 @@ from PIL import Image
 
 from common import COEFS, CONDS, GEN, GT, SEEDS, UNSEEN, load_object, object_mask, tag
 
-LAB = "D:/ML/gloss-perception-lab"
+LAB = "D:/project/gloss-perception-lab"
 sys.path.insert(0, LAB)
 from scripts.highlight_cues import cues_for_batch, erode  # noqa: E402
 from src.models.features import GlossFeatures  # noqa: E402
