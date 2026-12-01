@@ -13,10 +13,9 @@ are first implemented from scratch (Part 1). Everything ran on one 8 GB GPU.
 - **Yet their features predict how translucent people find an object.** A linear readout of Zero-1-to-3's CLIP
   image embedding predicts the ratings of 122 soap photos (r = 0.93; 14 image statistics: 0.69), including the
   difference between two photos of the same soap under different light (r = 0.60; image statistics and colour: 0.01).
-- **The generator barely uses what its encoder carries.** Pushing the embedding toward translucency across the
-  whole range of the soaps makes the far side slightly brighter and softer, but only about 2% of the push reaches
-  the output, as for random directions, and the images still look like metal. A better encoder alone would not
-  close the gap.
+- **The generator barely uses what its encoder carries.** Even when the embedding is pushed to the most
+  translucent end of the soap photos, the generated far side closes only about a quarter of the gap to the true
+  one, and the images still look like metal. A better encoder alone would not close the gap.
 
 ![Truth, opaque control, Zero-1-to-3 and TripoSR from four directions](image_to_3d/figures/views_front_light.png)
 
